@@ -1,0 +1,38 @@
+### Get all customers
+GET http://localhost:8080/api/customers
+
+### Get one customer
+GET http://localhost:8080/api/customers/1
+
+### Filter by name
+GET http://localhost:8080/api/customers?name=bauer
+
+### Create a customer
+POST http://localhost:8080/api/customers
+Content-Type: application/json
+
+{"firstName": "Anna", "lastName": "Nowak", "email": "anna@example.com"}
+
+### Update a customer
+PUT http://localhost:8080/api/customers/1
+Content-Type: application/json
+
+{"firstName": "Jack", "lastName": "Bauer", "email": "jack.new@example.com"}
+
+### Delete a customer
+DELETE http://localhost:8080/api/customers/2
+
+### Error 404: customer does not exist
+GET http://localhost:8080/api/customers/999
+
+### Error 400: invalid body
+POST http://localhost:8080/api/customers
+Content-Type: application/json
+
+{"firstName": "", "lastName": ""}
+
+### App info
+GET http://localhost:8080/api/info
+
+### Statistics (after the partner's Pull Request is merged)
+GET http://localhost:8080/api/customers/statistics

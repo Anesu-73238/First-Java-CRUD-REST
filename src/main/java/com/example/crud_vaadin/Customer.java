@@ -13,6 +13,7 @@ public class Customer {
 
     private String firstName;
     private String lastName;
+    private String email;
 
     protected Customer() {
     }
@@ -21,6 +22,17 @@ public class Customer {
         this.firstName = firstName;
         this.lastName = lastName;
     }
+
+    public Customer(String firstName, String lastName, String email)
+    {
+        this.firstName = firstName;
+        this.lastName = lastName;
+        this.email = email;
+
+    }
+
+    public String getEmail() { return email; }
+    public void setEmail(String email) { this.email = email; }
 
     public Long getId() { return id; }
     public String getFirstName() { return firstName; }
@@ -32,4 +44,8 @@ public class Customer {
     public String toString() {
         return String.format("Customer[id=%d, firstName='%s', lastName='%s']", id, firstName, lastName);
     }
+
+
+
+
 }
